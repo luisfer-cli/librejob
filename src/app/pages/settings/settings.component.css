@@ -3,6 +3,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
   margin-bottom: 10px;
 }
 
@@ -33,6 +34,7 @@
 
 .actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   margin-top: 14px;
 }
@@ -202,7 +204,7 @@
 
 .provider-url,
 .style-desc {
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-muted);
 }
 

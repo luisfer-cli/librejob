@@ -24,15 +24,15 @@
 </div>
 
 <div class="card list-card" *ngIf="!showNew && tests.length">
-  <div class="test-row" *ngFor="let t of tests">
-    <div class="test-row-main">
-      <a [routerLink]="['/tests', t.id]" class="test-row-title">{{ t.title }}</a>
-      <span class="muted test-row-sub">
+  <div class="list-row" *ngFor="let t of tests">
+    <div class="list-row-main">
+      <a [routerLink]="['/tests', t.id]" class="list-row-title">{{ t.title }}</a>
+      <span class="list-row-sub">
         {{ t.jobOfferId == null ? ("tests.standalone" | t) : ("tests.fromOffer" | t) }}
         <ng-container *ngIf="t.createdAt"> · {{ t.createdAt }}</ng-container>
       </span>
     </div>
-    <div class="test-row-actions">
+    <div class="list-row-actions">
       <a class="btn btn-sm btn-primary" [routerLink]="['/tests', t.id]">
         <span class="nf nf-clipboard"></span> {{ "tests.do" | t }}
       </a>
@@ -43,7 +43,7 @@
   </div>
 </div>
 
-<p class="empty" *ngIf="!showNew && !tests.length">
+<p class="card empty empty-panel" *ngIf="!showNew && !tests.length">
   <span class="nf nf-book"></span>
   {{ "tests.empty" | t }}
 </p>

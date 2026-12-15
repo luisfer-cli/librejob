@@ -16,6 +16,7 @@
           ? ('nav.expand' | t)
           : ('nav.collapse' | t)
       "
+      [attr.aria-label]="settings.sidebarMode() === 'collapsed' ? ('nav.expand' | t) : ('nav.collapse' | t)"
     >
       <span
         class="nf"
@@ -80,6 +81,7 @@
       class="theme-toggle"
       (click)="settings.toggleTheme()"
       [title]="'theme.toggle' | t"
+      [attr.aria-label]="'theme.toggle' | t"
     >
       <span
         class="nf"
@@ -102,6 +104,7 @@
   class="floating-menu"
   (click)="settings.toggleSidebarHidden()"
   [title]="'nav.showMenu' | t"
+  [attr.aria-label]="'nav.showMenu' | t"
 >
   <span class="nf nf-menu"></span>
 </button>

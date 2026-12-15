@@ -1,52 +1,9 @@
-.list-card {
-  padding: 6px;
-}
-
 .offer-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 12px;
-  border-radius: 8px;
   cursor: pointer;
-  transition: background 0.12s;
-}
-
-.offer-row:hover {
-  background: var(--bg-subtle);
-}
-
-.offer-row-main {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
-
-.offer-row-title {
-  font-weight: 600;
-  font-size: 13.5px;
-  color: var(--text);
-}
-
-.offer-row-title:hover {
-  text-decoration: none;
-}
-
-.offer-row-sub {
-  font-size: 12px;
-  color: var(--text-muted);
-}
-
-.offer-row-right {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
 }
 
 .paste-input {
-  font-size: 13.5px;
+  font-size: 14px;
   min-height: 200px;
   width: 100%;
 }
@@ -67,6 +24,7 @@
 
 .actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   margin-top: 12px;
 }

@@ -7,16 +7,16 @@
 
 <!-- Lista -->
 <div *ngIf="!showNew && offers.length" class="card list-card">
-  <div class="offer-row" *ngFor="let o of offers" (click)="openOffer(o.id)">
-    <div class="offer-row-main">
-      <span class="offer-row-title">{{ o.title || ("offers.noTitle" | t) }}</span>
-      <span class="offer-row-sub">
+  <div class="list-row offer-row" *ngFor="let o of offers" (click)="openOffer(o.id)">
+    <div class="list-row-main">
+      <span class="list-row-title">{{ o.title || ("offers.noTitle" | t) }}</span>
+      <span class="list-row-sub">
         <ng-container *ngIf="o.company">{{ o.company }}</ng-container>
         <ng-container *ngIf="o.location"> · {{ o.location }}</ng-container>
         <ng-container *ngIf="o.salary"> · {{ o.salary }}</ng-container>
       </span>
     </div>
-    <div class="offer-row-right">
+    <div class="list-row-actions">
       <span class="badge" [class]="'badge-' + o.status">{{ "status." + o.status | t }}</span>
       <button
         class="btn btn-sm btn-ghost btn-icon"
@@ -29,7 +29,7 @@
   </div>
 </div>
 
-<p *ngIf="!showNew && !offers.length" class="empty">
+<p *ngIf="!showNew && !offers.length" class="card empty empty-panel">
   <span class="nf nf-briefcase"></span>
   {{ "offers.empty" | t }}
 </p>
